@@ -1,7 +1,6 @@
 const menuButton = document.querySelector(".menu-button");
 const mainNav = document.querySelector(".main-nav");
 const navLinks = document.querySelectorAll(".main-nav a");
-const toast = document.querySelector(".toast");
 
 document.getElementById("year").textContent = new Date().getFullYear();
 
@@ -53,23 +52,3 @@ document.querySelectorAll("main section[id]").forEach((section) => {
   sectionObserver.observe(section);
 });
 
-function showToast(message) {
-  toast.textContent = message;
-  toast.classList.add("show");
-
-  window.clearTimeout(showToast.timer);
-  showToast.timer = window.setTimeout(() => {
-    toast.classList.remove("show");
-  }, 2400);
-}
-
-document.querySelector(".copy-phone").addEventListener("click", async (event) => {
-  const phone = event.currentTarget.dataset.phone;
-
-  try {
-    await navigator.clipboard.writeText(phone);
-    showToast("Celular copiado: " + phone);
-  } catch (error) {
-    showToast("Celular: " + phone);
-  }
-});

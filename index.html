@@ -348,25 +348,41 @@
 
     <section class="section contact-section" id="contacto">
       <div class="contact-panel reveal">
-        <div>
-          <p class="section-kicker">Contacto</p>
+        <div class="contact-intro">
+          <p class="section-kicker">Hablemos</p>
           <h2>Lista para conversar sobre nuevos proyectos</h2>
           <p>Para oportunidades frontend, desarrollo web o colaboraciones digitales, puedes contactarme directamente.</p>
+          <div class="contact-status">
+            <span aria-hidden="true"></span>
+            Disponible para nuevos proyectos
+          </div>
         </div>
 
-        <div class="contact-actions">
+        <div class="contact-actions" role="group" aria-label="Canales de contacto">
           <a class="contact-link whatsapp" href="https://wa.me/51922013597?text=Hola%20Samanta%2C%20vi%20tu%20portafolio%20y%20me%20gustaria%20contactarte." target="_blank" rel="noopener">
-            WhatsApp: 922 013 597
+            <span class="contact-icon" aria-hidden="true">WA</span>
+            <span class="contact-copy">
+              <strong>Iniciar conversación</strong>
+              <small>Escríbeme por WhatsApp</small>
+            </span>
+            <span class="contact-arrow" aria-hidden="true">↗</span>
           </a>
-          <a class="contact-link" href="https://www.linkedin.com/in/samanta-mogrovejo/" target="_blank" rel="noopener">
-            LinkedIn
+          <a class="contact-link social-link" href="https://www.linkedin.com/in/samanta-mogrovejo/" target="_blank" rel="noopener">
+            <span class="contact-icon" aria-hidden="true">in</span>
+            <span class="contact-copy">
+              <strong>LinkedIn</strong>
+              <small>Perfil profesional</small>
+            </span>
+            <span class="contact-arrow" aria-hidden="true">↗</span>
           </a>
-          <a class="contact-link" href="https://github.com/SamBrizet" target="_blank" rel="noopener">
-            GitHub
+          <a class="contact-link social-link" href="https://github.com/SamBrizet" target="_blank" rel="noopener">
+            <span class="contact-icon" aria-hidden="true">GH</span>
+            <span class="contact-copy">
+              <strong>GitHub</strong>
+              <small>Proyectos y código</small>
+            </span>
+            <span class="contact-arrow" aria-hidden="true">↗</span>
           </a>
-          <button class="contact-link copy-phone" type="button" data-phone="922013597">
-            Copiar celular
-          </button>
         </div>
       </div>
     </section>
@@ -377,7 +393,6 @@
     <a href="#inicio">Volver arriba</a>
   </footer>
 
-  <div class="toast" role="status" aria-live="polite"></div>
   <script src="assets/js/script.js"></script>
 </body>
 </html>
