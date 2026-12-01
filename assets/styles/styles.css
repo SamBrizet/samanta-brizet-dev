@@ -306,6 +306,49 @@ h1 {
   font-weight: 700;
 }
 
+.cv-section {
+  padding: 46px clamp(18px, 5vw, 72px);
+  background: #eef4f1;
+}
+
+.cv-panel {
+  display: flex;
+  max-width: 1160px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  margin: 0 auto;
+  padding: clamp(24px, 4vw, 38px);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--mint);
+  border-radius: 18px;
+  box-shadow: 0 12px 32px rgba(29, 52, 56, 0.08);
+}
+
+.cv-panel h2 {
+  max-width: 30ch;
+  margin-bottom: 8px;
+  font-size: clamp(1.45rem, 2.8vw, 2.1rem);
+  line-height: 1.2;
+}
+
+.cv-panel p:not(.section-kicker) {
+  margin-bottom: 0;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.cv-download {
+  flex: 0 0 auto;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+.cv-download span {
+  font-size: 1.15rem;
+}
+
 .section {
   padding: 92px clamp(18px, 5vw, 72px);
   background: #eef4f1;
@@ -755,6 +798,11 @@ h1 {
     justify-content: flex-start;
     max-width: none;
   }
+
+  .cv-panel {
+    align-items: flex-start;
+    flex-direction: column;
+  }
 }
 
 @media (max-width: 720px) {
@@ -798,6 +846,19 @@ h1 {
     margin-top: -34px;
     padding: 22px;
     gap: 16px;
+  }
+
+  .cv-section {
+    padding: 34px 18px;
+  }
+
+  .cv-panel {
+    gap: 20px;
+    padding: 22px;
+  }
+
+  .cv-download {
+    width: 100%;
   }
 
   .profile-card h2 {
